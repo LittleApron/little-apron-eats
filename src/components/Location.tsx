@@ -64,12 +64,13 @@ const Location = () => {
                         <p>Sunday: 8:00 AM - 3:00 PM</p>
                       </div>
 
-                      {/* <p className="font-medium text-coffee-dark">
+                      <p className="font-medium text-coffee-dark">
                         Amended Opening Hours
                       </p>
                       <div className="text-muted-foreground space-y-1">
-                        <p>24 February 2026: closed for maintenance</p>                        
-                      </div> */}
+                        <p>26 Dec 2026 & 01 Jan 2027: closed</p> 
+                        <p>27 Dec 2026 to 31 Dec 2026: 9:00 AM - 2:00 PM</p>                       
+                      </div>
                     </div>
                   </div>
 

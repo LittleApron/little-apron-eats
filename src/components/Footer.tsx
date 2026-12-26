@@ -50,11 +50,15 @@ const Footer = () => {
                 <span>8:00 AM - 3:00 PM</span>
               </div>
             </div>
-            {/* <h3 className="font-semibold mb-4">Amended Opening Hours</h3>
+            <h3 className="font-semibold mb-4">Amended Opening Hours</h3>
             <div className="flex justify-between">
-              <span>24 February 2026:</span>
+              <span>26 Dec 2026 & 01 Jan 2027:</span>
               <span>closed</span>
-            </div> */}
+            </div>
+            <div className="flex justify-between">
+              <span>27 Dec 2026 to 31 Dec 2026:</span>
+              <span>9:00 AM - 2:00 PM</span>
+            </div>
           </div>
         </div>
 
