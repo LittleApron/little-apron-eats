@@ -1,3 +1,4 @@
+/*import heroImage from "@/assets/hero-coffee-shop.jpg";*/
 import heroImage from "@/assets/hero-coffee-shop.jpg";
 import { Button } from "@/components/ui/button";
 
